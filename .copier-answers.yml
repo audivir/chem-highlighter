@@ -1,9 +1,10 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 author_email: pypi@audivir.de
 author_name: Tim Hörmann
 description: Highlighting API for chemical molecules.
+forge: github
 github_org: audivir
 project_name: chem-highlighter
 project_slug: chem_highlighter
